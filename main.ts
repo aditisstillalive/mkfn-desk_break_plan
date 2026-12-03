@@ -12,7 +12,7 @@ Wed 11:00 Back: 8 seated cat-cows; gentle seated twist 20 s each side; stand, re
 Thu 14:00 Wrists: arm out, palm up, ease fingers back 20 s each; 10 fist-and-spread; 3 sighs: inhale, top-up sniff, long exhale.
 Fri 10:00 Legs: 10 sit-to-stands from a non-rolling chair; 15 calf raises holding the desk; walk 1 min.
 Sat 11:00 Posture: back to a wall, head, shoulders and hips touching, 30 s; then sit tall, feet flat, screen at eye level.
-Sun anytime Reset: repeat your favourite day; finish with 6 breaths, 4 s in, 6 s out.`;
+Sun 11:00 Reset: repeat your favourite day; finish with 6 breaths, 4 s in, 6 s out.`;
 
 const MAX_CHARS = 1000;
 
